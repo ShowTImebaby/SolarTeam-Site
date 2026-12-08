@@ -12,9 +12,9 @@ werden. Die Website verwendet Systemschriften und benötigt keine externen Resso
 
 ## Vor der Veröffentlichung
 
-- Firmenanschrift, verantwortliche Angaben und weitere erforderliche Inhalte für
-  das Impressum sowie eine passende Datenschutzerklärung ergänzen und rechtlich
-  prüfen.
+- Das vorhandene Impressum, insbesondere die Angaben zur Gewerbeanmeldung, und
+  die Datenschutzerklärung mit Blick auf das tatsächliche Hosting und die
+  Datenverarbeitung rechtlich prüfen.
 - Leistungen und Formulierungen mit dem Unternehmen abstimmen.
 - Die Website enthält bewusst kein Anfrageformular. Der E-Mail-Link öffnet das
   E-Mail-Programm der Besucher; die Website selbst versendet keine Nachrichten.
